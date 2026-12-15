@@ -6,9 +6,9 @@ Invoice Validation & Review API: a project I am building while learning.
 Early practice stage. The API and database are not built yet.
 
 ## Contents
-- practice/day01_total.py: invoice total (subtotal + tax)
-- practice/day01_sum.py: adding a list of numbers with a loop
-- practice/day01_select.sql: two SELECT queries (not run yet)
+- practice/day01_*.py: invoice total and list sum
+- practice/day02_*.py: comparisons, if/else, counting and a simple invoice checker
+- practice/day01_select.sql, day02_where.sql: SQL written on paper (invoices table not created yet)
 
 ## Run (needs Python 3)
     python practice/day01_total.py
